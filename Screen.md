@@ -31,7 +31,7 @@ NavigationWrapper.addProvider(ReduxProvider, {store});
 
 ## Options
 
-You can set navigationOptions either when you register a screen or at the screen component itself as static variable.
+You can set navigationOptions either when you register a screen or at the screen component itself as a static variable.
 
 ```js
 class ScreenComponent extends React.Component {
