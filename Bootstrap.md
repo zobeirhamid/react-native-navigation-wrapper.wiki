@@ -3,7 +3,7 @@
 Before starting your application you can add promises which will be resolved first before starting the application.
 
 ```js
-NavigationWrapper.addBootstrap(RealmService.open(databaseOptions, sync));
+NavigationWrapper.addBootstrap(new Promise());
 ```
 
 ## Starting Application
