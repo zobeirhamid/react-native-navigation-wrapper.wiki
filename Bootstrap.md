@@ -1,7 +1,5 @@
 # Bootstrap
 
-## Adding Promise
-
 Before starting your application you can add promises which will be resolved first before starting the application.
 
 ```js
