@@ -1,7 +1,5 @@
 # Screen
 
-This section of the 
-
 ## Register a Screen
 
 If you wanna include a Screen to your navigation flow, you would have to register it beforehand.
