@@ -1,7 +1,5 @@
 # Tab Navigation
 
-## Description
-
 ## Usage
 
 You create a new Tabs Component, which will have the structure of your TabBar. You can set Tab Props either on the TabBar Component or directly on the Tab. Currently, the Tab Bar only allows pre-registered icons using react-native-vector-icons. After you created the Tabs Component you start the application.
